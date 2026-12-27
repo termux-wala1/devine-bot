@@ -3,6 +3,6 @@
     android:layout_height="match_parent"
     android:orientation="vertical">
 
-    <!-- Layout for Motu ka dost kon tha -->
+    <!-- Add your UI components here -->
 
 </LinearLayout>
